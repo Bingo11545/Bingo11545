@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Haileyesus Tadilo — digital engineering</title>
+  <desc id="desc">A deep navy technical grid with an electric cyan signal orbit around the HT monogram.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050B16"/>
+      <stop offset="0.58" stop-color="#0A1930"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.08"/>
+      <stop offset="0.48" stop-color="#31C8FF"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#0C5B87" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#07111F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7DD3FC" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="280" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="280" rx="22" fill="url(#grid)"/>
+  <ellipse cx="600" cy="140" rx="360" ry="180" fill="url(#core)"/>
+  <path d="M0 204H326C399 204 427 102 500 102H700C773 102 801 204 874 204H1200" fill="none" stroke="url(#signal)" stroke-width="2"/>
+  <path d="M0 220H340C421 220 438 166 505 166H695C762 166 779 220 860 220H1200" fill="none" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1"/>
+  <ellipse cx="600" cy="140" rx="112" ry="76" fill="none" stroke="#2CCBFF" stroke-opacity="0.26" stroke-width="1.5" transform="rotate(-18 600 140)"/>
+  <ellipse cx="600" cy="140" rx="84" ry="108" fill="none" stroke="#3B82F6" stroke-opacity="0.34" stroke-width="1.5" transform="rotate(32 600 140)"/>
+  <circle cx="600" cy="140" r="52" fill="#08182A" stroke="#39D3FF" stroke-opacity="0.72" stroke-width="1.5"/>
+  <circle cx="600" cy="140" r="44" fill="none" stroke="#38BDF8" stroke-opacity="0.2"/>
+  <text x="600" y="153" fill="#E8F7FF" font-family="Inter, Segoe UI, sans-serif" font-size="38" font-weight="650" letter-spacing="2" text-anchor="middle">HT</text>
+  <circle cx="406" cy="204" r="4" fill="#38BDF8" filter="url(#glow)"/>
+  <circle cx="794" cy="204" r="4" fill="#38BDF8" filter="url(#glow)"/>
+  <circle cx="516" cy="100" r="3" fill="#67E8F9" filter="url(#glow)"/>
+  <circle cx="684" cy="100" r="3" fill="#67E8F9" filter="url(#glow)"/>
+  <text x="42" y="52" fill="#8BAEC8" font-family="JetBrains Mono, Consolas, monospace" font-size="11" letter-spacing="2.4">ETHIOPIA / INDEPENDENT DIGITAL WORK</text>
+  <text x="1158" y="52" fill="#8BAEC8" font-family="JetBrains Mono, Consolas, monospace" font-size="11" letter-spacing="2.4" text-anchor="end">SYSTEMS · PRODUCT · DESIGN</text>
+</svg>
