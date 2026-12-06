@@ -6,7 +6,7 @@
 
 <p><strong>I build practical digital products, modern web applications, and mobile experiences.</strong></p>
 
-<p>Ethiopia · <a href="https://github.com/Bingo11545">GitHub</a> · <a href="https://www.linkedin.com/company/futurexy01/">LinkedIn · FUTURE XY</a> · <a href="https://t.me/h1webdevelopment">Telegram</a> · <a href="https://your-portfolio-domain.example">Portfolio domain placeholder</a></p>
+<p>Ethiopia · <a href="https://github.com/Bingo11545">GitHub</a> · <a href="https://www.linkedin.com/in/haileyesus-tadilo/">LinkedIn</a> · <a href="https://futurexy.com.et/">Portfolio</a> · <a href="https://t.me/h1webdevelopment">Telegram</a></p>
 
 <p><code>PRODUCT DEVELOPMENT</code> &nbsp; <code>WEB ENGINEERING</code> &nbsp; <code>DIGITAL DESIGN</code></p>
 
@@ -157,10 +157,11 @@ These cards are generated from public GitHub activity. If an image service is un
 ## Contact
 
 - **GitHub:** [github.com/Bingo11545](https://github.com/Bingo11545)
-- **LinkedIn:** [FUTURE XY on LinkedIn](https://www.linkedin.com/company/futurexy01/)
+- **LinkedIn:** [Haileyesus Tadilo](https://www.linkedin.com/in/haileyesus-tadilo/)
+- **FUTURE XY LinkedIn:** [Company page](https://www.linkedin.com/company/futurexy01/)
 - **Telegram developer contact:** [@h1webdevelopment](https://t.me/h1webdevelopment)
 - **FUTURE XY on Telegram:** [Group](https://t.me/FUTUREXY01) · [Channel](https://t.me/FUTUREXY0)
-- **Personal portfolio:** Domain to be confirmed; the placeholder above should be replaced when the domain is ready.
+- **Personal portfolio:** [futurexy.com.et](https://futurexy.com.et/)
 
 ---
 
