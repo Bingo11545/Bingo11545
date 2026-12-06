@@ -49,7 +49,6 @@ I work with full-stack web applications, Progressive Web Apps (PWAs), and React 
 **Mobile development**
 
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Android Development](https://img.shields.io/badge/Android%20Development-3DDC84?style=flat&logo=android&logoColor=111111)
 
@@ -58,7 +57,6 @@ I work with full-stack web applications, Progressive Web Apps (PWAs), and React 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![UI/UX Design](https://img.shields.io/badge/UI%2FUX%20Design-7357FF?style=flat)
 ![CapCut](https://img.shields.io/badge/CapCut-111111?style=flat&logo=capcut&logoColor=white)
-Video editing · Content creation
 
 **Tools & platforms**
 
@@ -70,14 +68,29 @@ Video editing · Content creation
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=111111)
 ![AletCloud](https://img.shields.io/badge/AletCloud-315B72?style=flat)
 
+**Cloud & Infrastructure**
+
+![Google Cloud Platform](https://img.shields.io/badge/Google%20Cloud%20Platform-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-315B72?style=flat)
+
+**Performance & Optimization**
+
+![Google PageSpeed Insights](https://img.shields.io/badge/PageSpeed%20Insights-4285F4?style=flat&logo=pagespeedinsights&logoColor=white)
+![Google Search Console](https://img.shields.io/badge/Google%20Search%20Console-458CF5?style=flat&logo=googlesearchconsole&logoColor=white)
+![Bing Webmaster Tools](https://img.shields.io/badge/Bing%20Webmaster%20Tools-008373?style=flat&logo=bing&logoColor=white)
+
+**Authentication & Security**
+
+![Google OAuth 2.0](https://img.shields.io/badge/Google%20OAuth%202.0-4285F4?style=flat&logo=google&logoColor=white)
+![Google Identity Services](https://img.shields.io/badge/Google%20Identity%20Services-4285F4?style=flat&logo=google&logoColor=white)
+![Google Sign-In](https://img.shields.io/badge/Google%20Sign--In-4285F4?style=flat&logo=google&logoColor=white)
+
 **SEO & digital growth**
 
 ![Technical SEO](https://img.shields.io/badge/Technical%20SEO-315B72?style=flat)
 ![Local SEO](https://img.shields.io/badge/Local%20SEO-315B72?style=flat)
 ![GEO](https://img.shields.io/badge/GEO-315B72?style=flat)
 ![Google Business Profile](https://img.shields.io/badge/Google%20Business%20Profile-4285F4?style=flat&logo=google&logoColor=white)
-![Google Search Console](https://img.shields.io/badge/Search%20Console-458CF5?style=flat&logo=googlesearchconsole&logoColor=white)
-![Bing Webmaster Tools](https://img.shields.io/badge/Bing%20Webmaster%20Tools-008373?style=flat&logo=bing&logoColor=white)
 
 ## Selected work
 
@@ -106,7 +119,7 @@ Video editing · Content creation
     </td>
     <td width="50%" valign="top">
       <h3>Mobile application development</h3>
-      <p>A technical focus area, not a claim of a published app. I work with React Native, Kotlin, and Java for cross-platform and Android development, mobile UI/UX implementation, API integration, and adaptive mobile interfaces.</p>
+      <p>A technical focus area, not a claim of a published app. I work with React Native and Java for cross-platform and Android development, mobile UI/UX implementation, API integration, and adaptive mobile interfaces.</p>
     </td>
   </tr>
 </table>
