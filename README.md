@@ -124,6 +124,66 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Bingo11545/ai-resume-builder">AI Resume Builder</a></h3>
+      <p><code>AI-POWERED RESUME CREATION</code></p>
+      <p>An AI-powered resume builder that turns structured career details and writing prompts into professional, ATS-focused resumes. It supports template and style customization, saved creations, shareable links, PDF/Word exports, Google sign-in, and Stripe credit billing.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-111827?style=flat&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript">
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
+        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&amp;logo=prisma&amp;logoColor=white" alt="Prisma">
+        <img src="https://img.shields.io/badge/NextAuth.js-111827?style=flat" alt="NextAuth.js">
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&amp;logo=stripe&amp;logoColor=white" alt="Stripe">
+        <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
+        <img src="https://img.shields.io/badge/MuAPI-155E75?style=flat" alt="MuAPI">
+      </p>
+      <p><a href="https://ai-resume-builder-five-olive.vercel.app/">Live demo</a></p>
+      <p><a href="https://github.com/Bingo11545/ai-resume-builder"><img src="https://img.shields.io/badge/VIEW%20ON%20GITHUB-0B78A5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View on GitHub"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Bingo11545/final-year-project-">Final Year Project</a></h3>
+      <p><code>AI INTEGRATED MISSING PERSON FINDER</code></p>
+      <p>A missing-person reporting and case-management system with public, law-enforcement, and admin roles. It accepts reports with photos, provides case dashboards, and uses an image-analysis service to detect faces and compare image descriptors for potential matches.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
+        <img src="https://img.shields.io/badge/Express.js-1F2937?style=flat&amp;logo=express&amp;logoColor=white" alt="Express.js">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat&amp;logo=python&amp;logoColor=white" alt="Python">
+        <img src="https://img.shields.io/badge/Flask-111827?style=flat&amp;logo=flask&amp;logoColor=white" alt="Flask">
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&amp;logo=firebase&amp;logoColor=111111" alt="Firebase">
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&amp;logo=opencv&amp;logoColor=white" alt="OpenCV">
+        <img src="https://img.shields.io/badge/MediaPipe-155E75?style=flat" alt="MediaPipe">
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
+      </p>
+      <p><a href="https://github.com/Bingo11545/final-year-project-"><img src="https://img.shields.io/badge/VIEW%20ON%20GITHUB-0B78A5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View on GitHub"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Bingo11545/Flight-reservation-system-group-3">Flight Reservation System</a></h3>
+      <p><code>COLLABORATIVE GROUP PROJECT</code></p>
+      <p>A collaborative C++ console project with modules for Addis Ababa flight availability and fares, flight dates, seat reservations and capacity, passenger file storage, and priority waitlist management.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&amp;logo=cplusplus&amp;logoColor=white" alt="C++">
+        <img src="https://img.shields.io/badge/Console%20Application-155E75?style=flat" alt="Console application">
+      </p>
+      <p><a href="https://github.com/Bingo11545/Flight-reservation-system-group-3"><img src="https://img.shields.io/badge/VIEW%20ON%20GITHUB-0B78A5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View on GitHub"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Bingo11545/student-management-cpp">Student Management System</a></h3>
+      <p><code>REPOSITORY: STUDENT-MANAGEMENT-CPP</code></p>
+      <p>The repository is named <code>student-management-cpp</code>, but its checked-in implementation is a browser-based page using HTML, CSS, and JavaScript (no C++ source file is present). Users can add, view, edit, and delete student name and age records; data is held in page memory.</p>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&amp;logo=html5&amp;logoColor=white" alt="HTML5">
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&amp;logo=css3&amp;logoColor=white" alt="CSS3">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&amp;logo=javascript&amp;logoColor=111111" alt="JavaScript">
+      </p>
+      <p><a href="https://github.com/Bingo11545/student-management-cpp"><img src="https://img.shields.io/badge/VIEW%20ON%20GITHUB-0B78A5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View on GitHub"></a></p>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" valign="top">
       <h3>Browser extension / Ad Blocker</h3>
       <p><code>IN DEVELOPMENT</code></p>
